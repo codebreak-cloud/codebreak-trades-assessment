@@ -1,0 +1,64 @@
+:root {
+  /* Colours */
+  --cb-black: #1d1d1d;
+  --cb-bg-0b: #0b0b0b;
+  --cb-bg-0d: #0d0d0d;
+  --cb-bg-panel: #141414;
+  --cb-bg-11: #111;
+  --cb-charcoal: #333;
+
+  --cb-yellow: #ffe800;
+  --cb-yellow-dark: #ccba00;
+  --cb-red: #ff3b2f;
+
+  --cb-grey-1: #dad9d7;
+  --cb-grey-2: #8a8a88;
+  --cb-grey-3: #6a6a68;
+  --cb-grey-4: #5a5a58;
+  --cb-off-white: #e9e9e7;
+  --cb-off-white-2: #c9c8c5;
+  --cb-white: #fff;
+
+  /* Type */
+  --font-display: 'Montserrat', sans-serif;
+  --font-body: 'Roboto', sans-serif;
+  --font-mono: 'Share Tech Mono', monospace;
+
+  --fs-12: 12px;
+  --fs-14: 14px;
+  --fs-16: 16px;
+  --fs-20: 20px;
+  --fs-24: 24px;
+  --fs-32: 32px;
+  --fs-40: 40px;
+  --fs-56: 56px;
+  --fs-72: 72px;
+
+  /* Spacing (8px grid) */
+  --sp-4: 4px;
+  --sp-8: 8px;
+  --sp-12: 12px;
+  --sp-16: 16px;
+  --sp-24: 24px;
+  --sp-32: 32px;
+  --sp-48: 48px;
+  --sp-64: 64px;
+  --sp-96: 96px;
+  --sp-128: 128px;
+
+  /* Radius */
+  --radius-sharp: 2px;
+
+  /* Shadows */
+  --shadow-cta: 4px 4px 0 #000;
+  --shadow-cta-hero: 5px 5px 0 #000;
+  --shadow-cta-press: 2px 2px 0 #000;
+
+  /* Motion */
+  --ease-cb: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 150ms;
+  --dur-med: 250ms;
+  --dur-slow: 400ms;
+
+  --content-max: 1180px;
+}

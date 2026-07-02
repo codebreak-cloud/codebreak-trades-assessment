@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+
+# Original design handoff bundle — duplicates the assets already in public/,
+# kept locally for reference only, not needed in the deployed repo.
+design_handoff_trades_assessment/

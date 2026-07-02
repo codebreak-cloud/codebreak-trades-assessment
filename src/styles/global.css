@@ -1,0 +1,135 @@
+@font-face {
+  font-family: 'Montserrat';
+  src: url('/fonts/Montserrat-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--cb-bg-0b);
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--cb-off-white);
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--cb-yellow);
+  color: #111;
+}
+
+button {
+  font: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+
+@keyframes cbBlink {
+  0%, 45% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+@keyframes cbFlicker {
+  0%, 100% { opacity: 0.05; }
+  48% { opacity: 0.09; }
+  50% { opacity: 0.03; }
+}
+@keyframes cbSpin {
+  to { transform: rotate(360deg); }
+}
+@keyframes cbSpinR {
+  to { transform: rotate(-360deg); }
+}
+@keyframes cbPulse {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 1; }
+}
+@keyframes cbFadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes cbBar {
+  from { width: 0; }
+  to { width: 100%; }
+}
+@keyframes cbScrollDot {
+  0% { transform: translateY(0); opacity: 1; }
+  70% { opacity: 1; }
+  100% { transform: translateY(14px); opacity: 0; }
+}
+
+.cb-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--cb-black);
+  background: var(--cb-yellow);
+  border: none;
+  padding: 18px 30px;
+  border-radius: var(--radius-sharp);
+  cursor: pointer;
+  box-shadow: var(--shadow-cta);
+  transition: transform var(--dur-fast) var(--ease-cb), box-shadow var(--dur-fast) var(--ease-cb);
+}
+.cb-cta:hover,
+.cb-cta:focus-visible {
+  transform: translate(2px, 2px);
+  box-shadow: var(--shadow-cta-press);
+}
+.cb-cta:active {
+  transform: translate(2px, 2px);
+  box-shadow: var(--shadow-cta-press);
+}
+
+.cb-mono {
+  font-family: var(--font-mono);
+}
+
+.cb-scanlines {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0),
+    rgba(0, 0, 0, 0) 2px,
+    rgba(0, 0, 0, 0.22) 3px,
+    rgba(0, 0, 0, 0) 4px
+  );
+  mix-blend-mode: multiply;
+}
+.cb-scanlines-flicker {
+  position: fixed;
+  inset: 0;
+  z-index: 61;
+  pointer-events: none;
+  background: var(--cb-yellow);
+  animation: cbFlicker 4.5s steps(2) infinite;
+  mix-blend-mode: overlay;
+  opacity: 0.05;
+}
+
+.cb-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
